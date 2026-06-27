@@ -1,4 +1,6 @@
-# 2026-06-27
+# Example Daily Memory
+
+Use this shape for `memory/YYYY-MM-DD.md`.
 
 ## Project Work
 
